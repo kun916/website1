@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KJain.com - Coaching</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <span class="logo">kjain.com</span>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#testimonials">Client Experiences</a>
+      <a href="#contact">Contact</a>
+      <!-- Add more links as needed -->
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <h1 class="headline">Find Your Focus</h1>
+      <div class="image-wrapper">
+        <img src="woman_sofa.jpeg" alt="Coaching Hero Image" />
+      </div>
+      <p class="description">
+        At KJain.com, we are devoted to elevating your mental and emotional well-being through comprehensive coaching.
+      </p>
+      <a href="#about" class="cta-btn">Get Started</a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="image-wrapper">
+        <img src="woman_sofa.jpeg" alt="About Coaching" />
+      </div>
+      <h2 class="headline">About</h2>
+      <p class="description">
+        KJain.com serves as an engaging platform for individuals seeking personal growth and emotional support.
+        Our licensed psychologist and certified life coach, based in Mumbai, offers both individual and group
+        sessions tailored to foster mental well-being, resilience, and career clarity. Our holistic approach
+        equips clients with tools for self-improvement and emotional strength, establishing the foundation for
+        lasting change and personal achievements.
+      </p>
+      <a href="#contact" class="cta-btn">Learn More</a>
+    </section>
+  </main>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+    <h2 class="headline">Client Experiences</h2>
+
+    <div class="testimonial-card">
+        <img id="woman_sofa.jpeg" src="woman_sofa.jpeg" alt="Client photo" />
+        <div class="testimonial-info">
+        <p class="testimonial-name" id="testimonial-name">Aarav Gupta</p>
+        <p class="testimonial-role">Testimonial</p>
+        <p class="testimonial-quote" id="testimonial-quote">
+            KJain.com has transformed my life. The coaching sessions helped me find clarity and purpose in my career.
+        </p>
+        </div>
+    </div>
+
+    <div class="pagination-dots">
+        <span class="dot active" id="dot-0"></span>
+        <span class="dot" id="dot-1"></span>
+        <span class="dot" id="dot-2"></span>
+    </div>
+
+    <button class="next-btn" onclick="nextTestimonial()" aria-label="Next testimonial">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="rgba(255,255,255,0.6)" viewBox="0 0 24 24">
+            <path d="M10 17l5-5-5-5v10z"/>
+            </svg>
+    </button>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+    <h2 class="headline">Let’s Connect</h2>
+    <p class="description">
+        Whether you're ready to begin your journey or just have a question, I’m here to listen.
+    </p>
+
+    <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+        <p>Email: <a href="mailto:hello@kjain.com">hello@kjain.com</a></p>
+        <p>Location: Mumbai, India</p>
+    </div>
+    </section>
+
+  <!-- Floating Buttons -->
+  <button class="scroll-up">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
